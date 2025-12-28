@@ -16,3 +16,5 @@ server/zotero-pdf2zh-next-venv
 server/zotero-pdf2zh-venv
 translated/*
 __pycache__
+*.log
+server/*.log
